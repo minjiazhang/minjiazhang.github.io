@@ -411,55 +411,79 @@ a {
           <table border="0">
             <tbody>
               <tr>
-                <td width="140"><img src="figs/superoffload.png" width="200" height="200"></td>
+                <td width="140"><img src="figs/x-moe.png" width="200" height="200"></td>
                 <td width="20"></td>
                 <td valign="middle" width="800">
-                  <p class="caption-1"><strong>SuperScale: AI Systems for GPU-CPU Superchips</strong></p>
+                  <p class="caption-1"><strong>AI Training Systems for Extreme-Scale Models</strong></p>
 
-                  <p class="caption-1"><strong><a href="https://arxiv.org/pdf/2509.21271">SuperOffload</a></strong> · <strong>ASPLOS 2026</strong> · <strong style="color:red;">Best Paper Honorable Mention</strong> <a href="https://supercomputing-system-ai-lab.github.io/projects/superoffload/">[Project Page]</a></p>
-                  <p style="margin-left:25px;">Enabled 25B-parameter training on one GH200 and 1M-token training on eight GH200s at 55% MFU. Featured by the <a href="https://www.linkedin.com/posts/pytorch_superoffload-unleashing-the-power-of-large-scale-activity-7113512167261616128-lfMI">PyTorch Official Blog</a> and <a href="https://events.linuxfoundation.org/pytorch-conference/program/schedule/">PyTorch Conference 2025 Keynote</a>.</p>
-
-                  <p class="caption-1"><strong><a href="https://arxiv.org/pdf/2601.20309">SuperInfer</a></strong> · <strong>MLSys 2026</strong> <a href="https://supercomputing-system-ai-lab.github.io/projects/superinfer/">[Project Page]</a>|
-                  <strong><a href="">SuperGuard</a></strong> · <strong>HPCA 2027</strong> <a href="">[Project Page]</a>
+                  <p class="caption-1">
+                    <strong><a href="https://arxiv.org/pdf/2508.13337">X-MoE</a></strong> (SC 2025, <strong style="color:red;">Best Student Paper Award</strong>) <a href="https://supercomputing-system-ai-lab.github.io/projects/x-moe/">[Project Page]</a>,
+                    <strong>X-MoE-4D</strong> (SC 2026) <a href="https://supercomputing-system-ai-lab.github.io/projects/x-moe-4d/">[Project Page]</a>,
+                    <strong><a href="https://www.usenix.org/system/files/atc25-lian.pdf">Universal Checkpointing (UCP)</a></strong> (USENIX ATC 2025)
                   </p>
-                  <!-- <p style="margin-left:25px;">Eliminated memory-induced head-of-line blocking under high load, improving TTFT SLO attainment by up to 74.7% while maintaining comparable throughput and TBT.</p> -->
+
+                  <p style="margin-left:25px;">X-MoE enables training MoE models 10× larger than prior systems on AMD supercomputers, while X-MoE-4D extends efficient training to trillion-parameter models on 960 AMD GPUs. Universal Checkpointing enables distributed training with reconfigurable parallelism across changing hardware resources.</p>
+
+                  <p class="caption-1">
+                    Earlier work:
+                    <strong><a href="https://proceedings.mlr.press/v162/rajbhandari22a.html">DeepSpeed-MoE</a></strong> (ICML 2022),
+                    <strong><a href="https://www.usenix.org/conference/atc21/presentation/ren-jie">ZeRO-Offload</a></strong> (USENIX ATC 2021)
+                  </p>
+
+                  <p style="margin-left:25px;">DeepSpeed-MoE advances trillion-parameter sparse model training, and ZeRO-Offload democratizes LLM training by enabling 13B-parameter training on a single GPU.</p>
                 </td>
               </tr>
             </tbody>
           </table>
           <table border="0">
             <tbody>
-            <tr>
-              <td width="140"><img src="figs/x-moe.png" width="200" height="200"></td>
-              <td width="20"></td>
-              <td valign="middle" width="800">
-                <p class="caption-1"><strong>X-MoE: Scalable Training and Inference for Trillion-Parameter Mixture-of-Experts Models</strong></p>
+              <tr>
+                <td width="140"><img src="figs/superoffload.png" width="200" height="200"></td>
+                <td width="20"></td>
+                <td valign="middle" width="800">
+                  <p class="caption-1"><strong>SuperScale: AI Systems for GPU-CPU Superchips</strong></p>
 
-                <p class="caption-1"><strong><a href="https://arxiv.org/pdf/2508.13337">X-MoE</a></strong> · <strong>SC 2025</strong> · <strong style="color:red;">Best Student Paper Award</strong> <a href="https://supercomputing-system-ai-lab.github.io/projects/x-moe/">[Project Page]</a></p>
-                <p style="margin-left:25px;">Enabled DeepSeek-style MoE models with up to 545B parameters on 1,024 AMD GPUs, supporting models 10× larger than prior methods under the same hardware budget while maintaining high training throughput.</p>
+                  <p class="caption-1">
+                    <strong><a href="https://arxiv.org/pdf/2509.21271">SuperOffload</a></strong> · <strong>ASPLOS 2026</strong> · <strong style="color:red;">Best Paper Honorable Mention</strong> <a href="https://supercomputing-system-ai-lab.github.io/projects/superoffload/">[Project Page]</a> |
+                    <strong><a href="https://arxiv.org/pdf/2601.20309">SuperInfer</a></strong> · <strong>MLSys 2026</strong> <a href="https://supercomputing-system-ai-lab.github.io/projects/superinfer/">[Project Page]</a> |
+                    <strong>SuperGuard</strong> · <strong>HPCA 2027</strong>
+                  </p>
 
-                <p class="caption-1"><strong>X-MoE-4D</strong> · <strong>SC 2026</strong> <a href="https://supercomputing-system-ai-lab.github.io/projects/x-moe-4d/">[Project Page]</a> |                  
-                <a href="https://openreview.net/pdf?id=D7pFsC7UAr">PuzzleMoE</a></strong> · <strong>ICML 2026</strong> <a href="https://supercomputing-system-ai-lab.github.io/projects/puzzlemoe/">[Project Page]</a> |
-                <a href="https://beichenhuang.github.io/assets/file/MiLo_effective_MoE_quantization.pdf">MiLo</a></strong> · <strong>MLSys 2025</strong> <a href="https://supercomputing-system-ai-lab.github.io/projects/milo/">[Project Page]</a>                 
-                </p>
-                <!-- <p style="margin-left:25px;">Broke the trillion-parameter scaling barrier for emerging MoEs, enabling efficient training across up to 2,048 AMD GPUs.</p> -->
-                <!-- <p class="caption-1"><strong><a href="https://beichenhuang.github.io/assets/file/MiLo_effective_MoE_quantization.pdf">MiLo</a></strong> · <strong>MLSys 2025</strong> <a href="https://supercomputing-system-ai-lab.github.io/projects/milo/">[Project Page]</a>
-</p>
-                <p style="margin-left:25px;">Enabled efficient 3-bit inference for large MoE models, delivering up to 1.26× speedup over state-of-the-art INT4 kernels with minimal accuracy loss.</p> -->
-              </td>
-            </tr>
+                  <p style="margin-left:25px;">SuperOffload enables 25B-parameter training on a single GH200 and million-token long context training on eight GH200s at 55% MFU. SuperInfer improves TTFT SLO attainment by up to 74.7% while maintaining comparable throughput and inter-token latency. SuperGuard uncovers and mitigates hidden CPU-GPU interference to protect the performance of LLM training and serving.</p>
+                </td>
+              </tr>
             </tbody>
           </table>
           <table border="0">
             <tbody>
               <tr>
-                <td width="140"><img src="figs/ucp.png" width="200" height="200"></td>
+                <td width="140"><img src="figs/VoltanaLLM.png" width="200" height="200"></td>
                 <td width="20"></td>
                 <td valign="middle" width="800">
-                  <p class="caption-1"><strong>Resilient and Reconfigurable AI Training</strong></p>
-                  <p class="caption-1"><strong><a href="https://arxiv.org/pdf/2406.18820">Universal Checkpointing</a></strong> · <strong>USENIX ATC 2025</strong> <a href="https://supercomputing-system-ai-lab.github.io/projects/ucp/">[Project Page]</a></p>
-                      <p style="margin-left:25px;">Adopted for resilient training by Microsoft Phi-3.5-MoE-42B (1.3M downloads), BigScience BLOOM-176B (5.0M downloads), Argonne National Laboratory’s AuroraGPT, Oak Ridge National Laboratory, and many others.</p>
-                      <p style="margin-left:25px;">Invited presentations at <a href="https://events.linuxfoundation.org/pytorch-day-france/">PyTorch Day 2025</a>, <a href="https://futurememorystorage.com/">FMS 2025</a>, and <a href="https://www.snia.org/sniadeveloper">SDC 2025</a>.</p>
+
+                  <p class="caption-1"><strong>Efficient AI Models and Inference</strong></p>
+
+                  <p class="caption-1">
+                    <strong><a href="https://arxiv.org/abs/2608.02438">XPress</a></strong> (ICLR 2027) <a href="https://github.com/Supercomputing-System-AI-Lab/xPress">[Code]</a>,
+                    <strong><a href="https://openreview.net/pdf?id=D7pFsC7UAr">PuzzleMoE</a></strong> (ICML 2026) <a href="https://supercomputing-system-ai-lab.github.io/projects/puzzlemoe/">[Project Page]</a>,
+                    <strong><a href="https://arxiv.org/abs/2610.09051">Universal Attention</a></strong> (COLM 2026),
+                    <strong><a href="https://aclanthology.org/2026.emnlp-main.2059/">Quantization Inflates Reasoning</a></strong> (EMNLP 2026),
+                    <strong><a href="https://arxiv.org/abs/2509.04827">VoltanaLLM</a></strong> (ISC 2026) <a href="https://supercomputing-system-ai-lab.github.io/projects/voltana/">[Project Page]</a>,
+                    <strong><a href="https://beichenhuang.github.io/assets/file/MiLo_effective_MoE_quantization.pdf">MiLo</a></strong> (MLSys 2025) <a href="https://supercomputing-system-ai-lab.github.io/projects/milo/">[Project Page]</a>,
+                    <strong><a href="https://aclanthology.org/2025.findings-acl.952.pdf">MiniKV</a></strong> (ACL Findings 2025) <a href="https://supercomputing-system-ai-lab.github.io/projects/minikv/">[Project Page]</a>
+                  </p>
+
+                  <p style="margin-left:25px;">PuzzleMoE and MiLo reduce the memory and computational costs of sparse models, while Universal Attention and MiniKV achieve extreme KV cache compression. Quantization Inflates Reasoning reveals the hidden cost of increased token generation in low-bit reasoning models. XPress accelerates speculative decoding through parallel refinement, and VoltanaLLM reduces GPU energy consumption by up to 36.3% while meeting latency objectives.</p>
+
+                  <p class="caption-1">
+                    Earlier work:
+                    <strong><a href="https://arxiv.org/abs/2310.01801">FastGen</a></strong> (ICLR 2024, <strong style="color:red;">Outstanding Paper Honorable Mention</strong>),
+                    <strong><a href="https://arxiv.org/abs/2207.00032">DeepSpeed-Inference</a></strong> (SC 2022),
+                    <strong><a href="https://arxiv.org/abs/2206.01861">ZeroQuant</a></strong> (NeurIPS 2022)
+                  </p>
+
+                  <p style="margin-left:25px;">FastGen enables adaptive KV cache compression, DeepSpeed-Inference achieves up to 6.4× lower latency and 4× higher throughput, and ZeroQuant enables efficient low-precision inference through post-training quantization.</p>
+
                 </td>
               </tr>
             </tbody>
@@ -470,41 +494,48 @@ a {
                 <td width="140"><img src="figs/UPI.png" width="200" height="200"></td>
                 <td width="20"></td>
                 <td valign="middle" width="800">
-                  <p class="caption-1"><strong>Scaling Long-Context AI</strong></p>
-                  <p class="caption-1"><strong><strong><a href="https://arxiv.org/pdf/2604.27089">AutoSP</a></strong></strong> · <strong>ICLR 2026</strong> <a href="https://supercomputing-system-ai-lab.github.io/projects/autosp/">[Project Page]</a></p>
-                  <p style="margin-left:25px;">Featured by <strong><a href="https://pytorch.org/blog/introducing-autosp/" style="color:royalblue;">PyTorch Official Blog.</a></strong> Automatically converted standard training code into sequence-parallel execution, increasing the maximum trainable context length by up to 2.7× on NVIDIA GPUs and 2.5× on AMD GPUs over hand-written baselines, with negligible runtime overhead. </p>
+
+                  <p class="caption-1"><strong>Scaling AI Models to Extreme Sequence Lengths</strong></p>
+
                   <p class="caption-1">
-                    <strong><a href="https://openreview.net/pdf?id=MjmORKLHUI">State-Equilibration Curriculum</a></strong> · <strong>ICLR 2027</strong>|
-                    <strong><a href="https://openreview.net/pdf?id=MjmORKLHUI">Universal Position Interpolation</a></strong> · <strong>ICLR 2026</strong>|
-                    <strong><a href="https://openreview.net/pdf?id=7p4duCnIJy">Universal Attention</a></strong> · <strong>CoLM 2026</strong>|
-                    <strong><a href="https://arxiv.org/pdf/2506.20686">MegaFold</a></strong> · <strong>ISC 2026</strong> <a href="https://supercomputing-system-ai-lab.github.io/projects/megafold/">[Project Page]</a>
+                    <strong>State-Equilibration Curriculum (SEC)</strong> (ICLR 2027),
+                    <strong><a href="https://openreview.net/pdf?id=MjmORKLHUI">UPI</a></strong> (ICLR 2026),
+                    <strong><a href="https://arxiv.org/abs/2604.27089">AutoSP</a></strong> (ICLR 2026) <a href="https://supercomputing-system-ai-lab.github.io/projects/autosp/">[Project Page]</a>,
+                    <strong><a href="https://arxiv.org/abs/2506.20686">MegaFold</a></strong> (ISC 2026) <a href="https://supercomputing-system-ai-lab.github.io/projects/megafold/">[Project Page]</a>
                   </p>
-                  <!-- <p style="margin-left:25px;">Extended hybrid Mamba-Transformer and pure Mamba models from 4K to as many as 64K tokens, a 16× context-length increase, using a closed-form, training-free method.</p> -->
-                  <!-- <p class="caption-1"><strong><a href="https://arxiv.org/pdf/2506.20686">MegaFold</a></strong> · <strong>ISC 2026</strong> <a href="https://supercomputing-system-ai-lab.github.io/projects/megafold/">[Project Page]</a></p>
-                  <p style="margin-left:25px;">
-                  The MegaFold Triton kernels for EvoFormer-style 3D attention operations have been adopted and extended in systems such as OpenFold3
-                  [<a href="https://www.amd.com/en/blogs/2026/openfold3-meets-amd-instinct-gpus-unlocking-scalable.html">AMD Blog</a>]. -->
+
+                  <p style="margin-left:25px;">UPI extends hybrid Mamba-Transformer models from 4K to 64K tokens without retraining, while SEC accelerates learning to generalize beyond training context lengths through state-equilibration curriculum learning. AutoSP automates sequence parallelism and activation checkpointing through compiler optimizations. MegaFold extends sequence scalability to protein foundation models by addressing the cubic computational and memory costs of 3D attention.</p>
+
+                  <p class="caption-1">
+                    Earlier work:
+                    <strong><a href="https://arxiv.org/abs/2309.14509">DeepSpeed-Ulysses</a></strong> (PODC 2024) <a href="https://github.com/deepspeedai/DeepSpeed/blob/master/blogs/deepspeed-ulysses/README.md">[Project Blog]</a>
                   </p>
+
+                  <p style="margin-left:25px;">DeepSpeed-Ulysses enables million-token sequence training through distributed attention computation, achieving 2.5× higher training throughput with 4× longer sequences than prior methods.</p>
+
                 </td>
               </tr>
             </tbody>
           </table>
           <table border="0">
             <tbody>
-            <tr>
-              <td width="140"><img src="figs/vecflow.png" width="200" height="200"></td>
-              <td width="20"></td>
-              <td valign="middle" width="800">
-                <p class="caption-1"><strong>VecFlow: GPU-Accelerated Vector Data Management</strong></p>
+              <tr>
+                <td width="140"><img src="figs/Vecflow-fresh.png" width="200" height="200"></td>
+                <td width="20"></td>
+                <td valign="middle" width="800">
 
-                <p class="caption-1"><strong><a href="https://arxiv.org/pdf/2506.00812">VecFlow</a></strong> · <strong>SIGMOD 2026</strong> <a href="https://supercomputing-system-ai-lab.github.io/projects/vecflow/filtered/">[Project Page]</a></p>
-                <p style="margin-left:25px;">The first GPU-accelerated filtered vector search system, delivering up to 100× higher throughput than state-of-the-art CPU systems. Recognized in an <a href="https://www.nvidia.com/en-us/on-demand/session/gtc25-s72905/">NVIDIA GTC 2025 talk</a> on GPU-accelerated vector search.</p>
-                <p class="caption-1">
-                  <strong><a href="https://dl.acm.org/doi/epdf/10.1145/3786706">VecFlow-Chamfer</a></strong> · <strong>SIGMOD 2026</strong> <a href="https://supercomputing-system-ai-lab.github.io/projects/vecflow/chamfer/">[Project Page]</a>|
-                  <strong><a href="">VecFlow-Fresh</a></strong> · <strong>SIGMOD 2027</strong> <a href="">[Project Page]</a>                
-                </p>
-                <!-- <p style="margin-left:25px;">Delivered up to 10× higher throughput than existing GPU-based multi-vector search systems while supporting high-recall Chamfer/MaxSim retrieval.</p></td> -->
-            </tr>
+                  <p class="caption-1"><strong>VecFlow: GPU-Accelerated Vector Data Management</strong></p>
+
+                  <p class="caption-1">
+                    <strong><a href="https://arxiv.org/pdf/2506.00812">VecFlow</a></strong> (SIGMOD 2026) <a href="https://supercomputing-system-ai-lab.github.io/projects/vecflow/filtered/">[Project Page]</a>,
+                    <strong><a href="https://dl.acm.org/doi/epdf/10.1145/3786706">VecFlow-Chamfer</a></strong> (SIGMOD 2026) <a href="https://supercomputing-system-ai-lab.github.io/projects/vecflow/chamfer/">[Project Page]</a>,
+                    <strong>VecFlow-Fresh</strong> (SIGMOD 2027)
+                  </p>
+
+                  <p style="margin-left:25px;">VecFlow enables GPU-accelerated filtered vector search, achieving up to 100× higher throughput than state-of-the-art CPU systems. VecFlow-Chamfer extends GPU acceleration to multi-vector retrieval, delivering up to 10× higher performance than prior GPU-based methods. VecFlow-Fresh extends high-performance vector search to dynamic, billion-scale datasets.</p>
+
+                </td>
+              </tr>
             </tbody>
           </table>
 
@@ -1979,44 +2010,233 @@ a {
           </div>
       
           <p></p>
-          <h1><a name="Impact" style="color:#40A6FF;">Research Impact and Open Source</h1>
-          <a></a>
-          <p>My research has contributed to widely used open-source AI infrastructure, large-scale model development, scientific discovery, and production AI systems.</p>
-          <ul class="impact-list">
+          <h1><a name="Impact" style="color:#40A6FF;">Research Impact and Adoption</a></h1>
+
+          <p>My research has contributed to widely adopted AI infrastructure, the development of large foundation models, national-scale computing, scientific discovery, and production AI services.</p>
+
+          <li class="impact-item">
+            <a class="impact-logo" href="https://github.com/deepspeedai/DeepSpeed">
+              <img src="images/logos/deepspeed_icon_color.svg" alt="DeepSpeed">
+            </a>
+
+            <div class="impact-description">
+              <strong><a href="https://github.com/deepspeedai/DeepSpeed">DeepSpeed:</a></strong>
+              As an early core contributor to DeepSpeed, I contributed to memory-efficient training
+              (<a href="https://www.usenix.org/system/files/atc21-ren-jie.pdf">ZeRO-Offload</a>),
+              large-scale MoE training and inference
+              (<a href="https://arxiv.org/abs/2201.05596">DeepSpeed-MoE</a>),
+              long-context training
+              (<a href="https://arxiv.org/abs/2309.14509">DeepSpeed-Ulysses</a>),
+              distributed inference
+              (<a href="https://arxiv.org/abs/2207.00032">DeepSpeed-Inference</a>),
+              and model compression
+              (<a href="https://arxiv.org/abs/2206.01861">ZeroQuant</a>,
+              <a href="https://arxiv.org/abs/2206.01859">XTC</a>).
+
+              DeepSpeed has enabled the training of major foundation models across industry,
+              open-source AI, and scientific computing, including Microsoft's
+              <a href="https://www.microsoft.com/en-us/research/blog/using-deepspeed-and-megatron-to-train-megatron-turing-nlg-530b-the-worlds-largest-and-most-powerful-generative-language-model/">Megatron-Turing NLG (530B)</a>
+              and <a href="https://huggingface.co/microsoft/Phi-3.5-MoE-instruct">Phi-3.5-MoE (42B)</a>,
+              AI21 Labs' <a href="https://www.ai21.com/research/jurassic-1-technical-details-evaluation/">Jurassic-1 (178B)</a>,
+              BigScience's <a href="https://huggingface.co/blog/bloom-megatron-deepspeed">BLOOM (176B)</a>,
+              <a href="https://github.com/THUDM/GLM-130B">GLM-130B</a>,
+              Yandex's <a href="https://github.com/yandex/YaLM-100B">YaLM (100B)</a>,
+              Amazon's <a href="https://www.amazon.science/blog/20b-parameter-alexa-model-sets-new-marks-in-few-shot-learning">AlexaTM (20B)</a>,
+              and EleutherAI's <a href="https://github.com/EleutherAI/gpt-neox">GPT-NeoX (20B)</a>
+              and <a href="https://github.com/EleutherAI/pythia">Pythia</a> model families.
+              Its adoption extends to multimodal models such as
+              <a href="https://github.com/haotian-liu/LLaVA">LLaVA</a>
+              and scientific foundation models such as
+              <a href="https://www.nature.com/articles/s41592-025-02636-z">xTrimoPGLM (100B)</a>
+              for protein modeling and Argonne National Laboratory's
+              <a href="https://www.deepspeed.ai/deepspeed4science/">GenSLMs (25B)</a>
+              and <a href="https://www.alcf.anl.gov/science/case-studies/auroragpt-large-scale-foundation-model-advancing-science">AuroraGPT</a>.
+              I continue to serve on the Technical Steering Committee of DeepSpeed,
+              now a hosted project of the
+              <a href="https://pytorch.org/blog/pytorch-foundation-welcomes-deepspeed-as-a-hosted-project/">PyTorch Foundation</a>.
+
+              <p>
+                <strong><a href="https://www.usenix.org/system/files/atc21-ren-jie.pdf">ZeRO-Offload:</a></strong>
+                Introduced CPU offloading of model states and optimizer computation to enable
+                billion-parameter model training on a single GPU.
+                Its memory management principles have influenced subsequent distributed training
+                systems, including
+                <a href="https://arxiv.org/abs/2304.11277">PyTorch Fully Sharded Data Parallel (FSDP)</a>
+                and
+                <a href="https://fairscale.readthedocs.io/en/stable/deep_dive/offload.html">Meta FairScale</a>.
+                Heterogeneous CPU-GPU training is now supported through
+                <a href="https://docs.pytorch.org/docs/main/distributed.fsdp.fully_shard.html">PyTorch FSDP2</a>,
+                <a href="https://huggingface.co/docs/transformers/en/deepspeed">Hugging Face Transformers</a>,
+                and
+                <a href="https://huggingface.co/docs/accelerate/en/usage_guides/deepspeed">Accelerate</a>.
+              </p>
+
+              <p>
+                <strong><a href="https://arxiv.org/abs/2309.14509">DeepSpeed-Ulysses:</a></strong>
+                Originally developed for million-token LLM training, Ulysses sequence parallelism
+                has been adopted across the AI software ecosystem, including
+                <a href="https://huggingface.co/docs/accelerate/en/concept_guides/sequence_parallelism">Hugging Face Accelerate</a>,
+                <a href="https://huggingface.co/blog/ulysses-sp">Transformers</a>,
+                <a href="https://verl.readthedocs.io/en/v0.5.x/perf/perf_tuning.html">veRL</a>,
+                <a href="https://www.snowflake.com/en/blog/engineering/ulysses-low-latency-llm-inference/">Snowflake Arctic</a>,
+                <a href="https://github.com/NVIDIA/TensorRT-LLM/blob/main/docs/source/blogs/tech_blog/blog25_Scaling_Video_Generation_Across_NVL72_Rack_with_TensorRT-LLM.md">NVIDIA TensorRT-LLM</a>,
+                <a href="https://github.com/sgl-project/sglang/blob/main/docs/docs/sglang-diffusion/parallelism.mdx">SGLang</a>,
+                and <a href="https://github.com/xdit-project/xDiT">xDiT</a>.
+                Ulysses also supports large-scale scientific foundation model development
+                at Argonne National Laboratory, including
+                <a href="https://samforeman.me/posts/auroragpt/long-sequences/">GenSLMs</a>
+                and the
+                <a href="https://arxiv.org/pdf/2509.13523">Argonne Earth Systems Model (AERIS)</a>.
+              </p>
+
+              <p>
+                <strong><a href="https://supercomputing-system-ai-lab.github.io/projects/ucp/">Universal Checkpointing:</a></strong>
+                My group at UIUC has continued contributing to DeepSpeed through Universal Checkpointing
+                for resilient and reconfigurable distributed training.
+                UCP has been adopted by
+                <a href="https://huggingface.co/microsoft/Phi-3.5-MoE-instruct">Microsoft Phi-3.5-MoE</a>,
+                <a href="https://huggingface.co/bigscience/bloom">BigScience BLOOM-176B</a>,
+                Argonne National Laboratory, Oak Ridge National Laboratory,
+                UC Berkeley, Baidu, StepFun, and others.
+                The work has been featured in presentations at
+                <a href="https://events.linuxfoundation.org/pytorch-day-france/">PyTorch Day 2025</a>,
+                <a href="https://futurememorystorage.com/">FMS 2025</a>,
+                and
+                <a href="https://www.snia.org/sniadeveloper">SDC 2025</a>.
+              </p>
+            </div>
+          </li>
 
             <li class="impact-item">
-              <a class="impact-logo" href="https://github.com/deepspeedai/DeepSpeed"><img src="images/logos/deepspeed_icon_color.svg" alt="DeepSpeed"></a>
-              <div class="impact-description"><strong><a href="https://github.com/deepspeedai/DeepSpeed">DeepSpeed:</a></strong> As an early member of DeepSpeed, I contributed to memory-efficient training (<a href="https://www.usenix.org/system/files/atc21-ren-jie.pdf">ZeRO-Offload</a>), large-scale MoE training and inference (<a href="https://arxiv.org/abs/2201.05596">DeepSpeed-MoE</a>), long-context training (<a href="https://arxiv.org/abs/2309.14509">DeepSpeed-Ulysses</a>), efficient model serving (<a href="https://arxiv.org/abs/2207.00032">DeepSpeed-Inference</a>), and model compression (<a href="https://arxiv.org/abs/2206.01861">ZeroQuant</a>, <a href="https://arxiv.org/abs/2206.01859">XTC</a>). More recently, my group at UIUC contributed <a href="https://supercomputing-system-ai-lab.github.io/projects/ucp/">Universal Checkpointing</a> to support reconfigurable distributed training. DeepSpeed technologies have supported the development of large foundation models, including Megatron-Turing 530B, BLOOM 176B, and Phi-3.5-MoE.</div>
+              <a class="impact-logo" href="https://vllm.ai/">
+                <img src="images/logos/vLLM-Logo.png" alt="vLLM">
+              </a>
+              <div class="impact-description">
+                <strong><a href="https://vllm.ai/">vLLM:</a></strong>
+                Our <a href="https://arxiv.org/abs/2608.02438">XPress</a>
+                speculative decoding algorithm has been integrated into
+                <a href="https://docs.vllm.ai/projects/speculators/en/latest/user_guide/algorithms/xpress/">vLLM Speculators</a>,
+                bringing our research on parallel refinement of diffusion drafters to the open-source LLM inference ecosystem.
+              </div>
             </li>
 
             <li class="impact-item">
-              <a class="impact-logo" href="https://vllm.ai/"><img src="images/logos/vLLM-Logo.png" alt="vLLM"></a>
-              <div class="impact-description"><strong><a href="https://vllm.ai/">vLLM:</a></strong> Our <a href="https://docs.vllm.ai/projects/speculators/en/latest/user_guide/algorithms/xpress/">XPress</a> speculative decoding technique has been integrated into the vLLM ecosystem to accelerate LLM generation.</div>
+              <a class="impact-logo" href="https://www.olcf.ornl.gov/">
+                <!-- Add ORNL logo using your local image path -->
+                ORNL
+              </a>
+              <div class="impact-description">
+                <strong><a href="https://www.olcf.ornl.gov/">National-Scale AI Computing:</a></strong>
+                In collaboration with Oak Ridge National Laboratory, our
+                <a href="https://supercomputing-system-ai-lab.github.io/projects/x-moe/">X-MoE</a>
+                and
+                <a href="https://supercomputing-system-ai-lab.github.io/projects/x-moe-4d/">X-MoE-4D</a>
+                systems enable efficient trillion-parameter MoE training on AMD-powered supercomputers.
+                X-MoE has been used as a benchmark workload for evaluating next-generation
+                computing systems at ORNL, including
+                <a href="https://www.hpe.com/us/en/newsroom/press-release/2026/11/hpe-built-lux-ai-cluster-debuts-at-no-14-on-the-top500.html">Lux</a>
+                and
+                <a href="https://www.olcf.ornl.gov/olcf-resources/compute-systems/discovery/">Discovery</a>,
+                helping inform future AI and scientific computing infrastructure.
+              </div>
             </li>
 
             <li class="impact-item">
-              <a class="impact-logo" href="https://pytorch.org/"><img src="images/logos/PyTorch_Logo.png" alt="PyTorch"></a>
-              <div class="impact-description"><strong><a href="https://pytorch.org/">PyTorch:</a></strong> Our research on <a href="https://pytorch.org/blog/superoffload-unleashing-the-power-of-large-scale-llm-training-on-superchips/">SuperOffload</a> and <a href="https://supercomputing-system-ai-lab.github.io/projects/autosp/">AutoSP</a> has been featured in official PyTorch technical blogs, with our superchip research also highlighted at the <a href="https://events.linuxfoundation.org/pytorch-conference/program/schedule/">PyTorch Conference keynote</a>.</div>
+              <a class="impact-logo" href="https://github.com/aqlaboratory/openfold">
+                <img src="images/logos/openfold_logo.jpg" alt="OpenFold">
+              </a>
+              <div class="impact-description">
+                <strong><a href="https://github.com/aqlaboratory/openfold">OpenFold and Scientific AI:</a></strong>
+                GPU kernel optimizations developed in our
+                <a href="https://supercomputing-system-ai-lab.github.io/projects/megafold/">MegaFold</a>
+                research have contributed to the optimization of OpenFold3 across GPU architectures.
+                Our collaboration with AMD and the OpenFold team is featured in the AMD technical blog
+                <a href="https://www.amd.com/en/blogs/2026/openfold3-meets-amd-instinct-gpus-unlocking-scalable.html">OpenFold3 Meets AMD Instinct GPUs: Unlocking Scalable, High-Throughput Structural Biology</a>.
+                The resulting optimized inference pipeline is used by the OpenFold team
+                to predict thousands of biomolecular structures per day.
+              </div>
             </li>
 
             <li class="impact-item">
-              <a class="impact-logo" href="https://bigscience.huggingface.co/"><img src="images/logos/BigScience.png" alt="BigScience"></a>
-              <div class="impact-description"><strong><a href="https://bigscience.huggingface.co/">BigScience:</a></strong> I co-chaired the <a href="https://docs.google.com/document/d/1ZThn1Tz_LA0Z2ayCfVyym9sCyedzgrUMAl0c1wMSgHc/edit">engineering and scaling group</a> of BigScience, an international open research collaboration, contributing to the distributed training of <a href="https://huggingface.co/bigscience/bloom">BLOOM 176B</a>, one of the largest open multilingual language models at the time of its release.</div>
+              <a class="impact-logo" href="https://bigscience.huggingface.co/">
+                <img src="images/logos/BigScience.png" alt="BigScience">
+              </a>
+              <div class="impact-description">
+                <strong><a href="https://bigscience.huggingface.co/">BigScience:</a></strong>
+                I co-chaired the
+                <a href="https://docs.google.com/document/d/1ZThn1Tz_LA0Z2ayCfVyym9sCyedzgrUMAl0c1wMSgHc/edit">engineering and scaling group</a>
+                of BigScience, an international open research collaboration,
+                contributing to the distributed training of
+                <a href="https://huggingface.co/bigscience/bloom">BLOOM 176B</a>,
+                one of the largest open multilingual language models at the time of its release.
+              </div>
             </li>
 
             <li class="impact-item">
-              <a class="impact-logo" href="https://github.com/aqlaboratory/openfold"><img src="images/logos/openfold_logo.jpg" alt="OpenFold"></a>
-              <div class="impact-description"><strong><a href="https://github.com/aqlaboratory/openfold">OpenFold and Scientific AI:</a></strong> GPU kernels developed in <a href="https://supercomputing-system-ai-lab.github.io/projects/megafold/">MegaFold</a> have been adopted and extended in OpenFold3 to accelerate protein structure prediction models across GPU architectures.</div>
+              <a class="impact-logo" href="https://www.microsoft.com/">
+                <img src="images/logos/microsoft-512.png" alt="Microsoft">
+              </a>
+              <div class="impact-description">
+                <strong>Production AI at Microsoft:</strong>
+                <a href="https://www.microsoft.com/en-us/research/publication/deepcpu-serving-rnn-based-deep-learning-models-10x-faster/">DeepCPU</a>
+                improved recurrent neural network inference performance by an order of magnitude,
+                enabling models that previously exceeded production latency requirements to be deployed
+                and saving millions of dollars in infrastructure costs.
+                My subsequent work on
+                <a href="https://arxiv.org/abs/2207.00032">DeepSpeed-Inference</a>
+                advanced efficient inference infrastructure for large Transformer models.
+              </div>
             </li>
 
             <li class="impact-item">
-              <a class="impact-logo" href="https://www.microsoft.com/"><img src="images/logos/microsoft-512.png" alt="Microsoft"></a>
-              <div class="impact-description"><strong>Production AI at Microsoft:</strong> <a href="https://www.microsoft.com/en-us/research/publication/deepcpu-serving-rnn-based-deep-learning-models-10x-faster/">DeepCPU</a> and <a href="https://arxiv.org/abs/2207.00032">DeepSpeed-Inference</a> technologies have been deployed in Microsoft products and services, including Bing, Ads, Azure SQL, and Windows, substantially reducing inference latency and computational costs.</div>
+              <a class="impact-logo" href="https://pytorch.org/">
+                <img src="images/logos/PyTorch_Logo.png" alt="PyTorch">
+              </a>
+              <div class="impact-description">
+                <strong><a href="https://pytorch.org/">PyTorch:</a></strong>
+                Our research on
+                <a href="https://pytorch.org/blog/superoffload-unleashing-the-power-of-large-scale-llm-training-on-superchips/">SuperOffload</a>
+                and
+                <a href="https://pytorch.org/blog/introducing-autosp/">AutoSP</a>
+                has been featured in official PyTorch technical blogs,
+                with our research on GPU-CPU Superchips also highlighted at the
+                <a href="https://events.linuxfoundation.org/pytorch-conference/program/schedule/">PyTorch Conference 2025 keynote</a>.
+              </div>
             </li>
+
             <li class="impact-item">
-              <a class="impact-logo" href="https://github.com/Supercomputing-System-AI-Lab"><img src="images/logos/github-logo.png" alt="GitHub"></a>
-              <div class="impact-description"><strong><a href="https://github.com/Supercomputing-System-AI-Lab">SSAIL Open-Source Software:</a></strong> Our lab actively develops and releases open-source systems, algorithms, and research artifacts to support reproducible research and facilitate technology adoption. Explore our open-source projects on <a href="https://github.com/Supercomputing-System-AI-Lab">GitHub</a>.</div>
+              <a class="impact-logo" href="https://www.nvidia.com/">
+                <img src="images/logos/nvidia.png" alt="NVIDIA">
+              </a>
+              <div class="impact-description">
+                <strong><a href="https://www.nvidia.com/">NVIDIA:</a></strong>
+                Our
+                <a href="https://supercomputing-system-ai-lab.github.io/projects/vecflow/">VecFlow</a>
+                GPU-accelerated vector data management systems build upon NVIDIA's cuVS ecosystem
+                and support filtered and multi-vector retrieval.
+                VecFlow was recognized in an
+                <a href="https://www.nvidia.com/en-us/on-demand/session/gtc25-s72905/">NVIDIA GTC 2025 talk</a>
+                on GPU-accelerated vector search.
+              </div>
             </li>
+
+            <li class="impact-item">
+              <a class="impact-logo" href="https://github.com/Supercomputing-System-AI-Lab">
+                <img src="images/logos/github-logo.png" alt="GitHub">
+              </a>
+              <div class="impact-description">
+                <strong><a href="https://github.com/Supercomputing-System-AI-Lab">SSAIL Open-Source Software:</a></strong>
+                Our lab maintains open-source research systems for large-model training,
+                inference, vector data management, and scientific computing, including
+                <a href="https://github.com/Supercomputing-System-AI-Lab/X-MoE">X-MoE</a>,
+                <a href="https://github.com/Supercomputing-System-AI-Lab/VecFlow">VecFlow</a>,
+                and
+                <a href="https://github.com/Supercomputing-System-AI-Lab/xPress">XPress</a>.
+                Explore our full portfolio on
+                <a href="https://github.com/Supercomputing-System-AI-Lab">GitHub</a>.
+              </div>
+            </li>
+
           </ul>
 
           <p></p>
